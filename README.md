@@ -21,6 +21,31 @@
 - **贴心陪伴**：应用里的狗狗「锦」会陪着你，还有本地合成的白噪音、夜间模式陪你安静写字
 - **自定义头像**：从相册选一张喜欢的图，自动裁成方形，只保存在本机
 
+## 🎬 操作演示
+
+[![锦记操作演示](demo/cover.png)](demo/jinji-demo.mp4)
+
+- [观看完整操作视频（49 秒 · MP4 · 4.5 MB）](demo/jinji-demo.mp4)
+- 演示内容：左右滑动翻阅日记 → 查看日记详情 → 写一篇日记 → 纪念航线与每年重复 → 每日日签签收 → 数据备份 → 夜间模式
+
+## 📱 界面截图
+
+| 日记本 | 日记详情 | 写日记 |
+| --- | --- | --- |
+| <img src="docs/screenshots/01-日记本.png" width="240"> | <img src="docs/screenshots/02-日记详情.png" width="240"> | <img src="docs/screenshots/03-写日记.png" width="240"> |
+
+| 纪念航线 | 纪念日编辑 | 日签（签收前） |
+| --- | --- | --- |
+| <img src="docs/screenshots/04-纪念航线.png" width="240"> | <img src="docs/screenshots/05-纪念日编辑.png" width="240"> | <img src="docs/screenshots/06-日签-签收前.png" width="240"> |
+
+| 日签 | 我的 | 数据备份 |
+| --- | --- | --- |
+| <img src="docs/screenshots/07-日签.png" width="240"> | <img src="docs/screenshots/08-我的.png" width="240"> | <img src="docs/screenshots/09-数据备份.png" width="240"> |
+
+| 夜间模式 | 纪念航线列表 |
+| --- | --- |
+| <img src="docs/screenshots/10-夜间模式.png" width="240"> | <img src="docs/screenshots/11-纪念航线列表.png" width="240"> |
+
 ## 🔒 关于数据与隐私
 
 - 所有数据都保存在你自己的设备上，**不上传、不联网、不追踪**
