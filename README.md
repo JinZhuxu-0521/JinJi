@@ -4,6 +4,30 @@
 
 **锦记**是一款完全本地运行的手绘风日记 App：没有广告，没有社交，没有账号注册，甚至不需要联网。你写的每一个字、贴的每一张照片，都只保存在你自己的手机里，不上传任何服务器——这是一个只属于你一个人的心情树洞。
 
+## 📱 界面一览
+
+<p align="center">
+  <img src="assets/screenshots/01-home.png" width="180" alt="日记本">
+  <img src="assets/screenshots/02-editor.png" width="180" alt="写日记">
+  <img src="assets/screenshots/03-memories.png" width="180" alt="纪念航线">
+  <br>
+  <sub>日记本 · 写日记 · 纪念航线</sub>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/04-quotes.png" width="180" alt="每日日签">
+  <img src="assets/screenshots/05-stats.png" width="180" alt="记录统计">
+  <img src="assets/screenshots/06-night.png" width="180" alt="夜间模式">
+  <br>
+  <sub>每日日签 · 记录统计 · 夜间模式</sub>
+</p>
+
+<p align="center">
+  <img src="assets/demo.gif" width="300" alt="锦记操作演示">
+  <br>
+  <sub>操作演示：日记本 → 写日记 → 纪念航线 → 每日日签 → 统计 → 我的 → 夜间模式</sub>
+</p>
+
 ## 📥 下载与安装
 
 - **安卓安装包**：[点这里直接下载 jinji-v1.6.6.apk](https://github.com/JinZhuxu-0521/JinJi/releases/download/v1.6.6/jinji-v1.6.6.apk)，下载后直接安装即可；也可以从仓库主页右侧的「发行版（Releases）」进入 v1.6.6 下载
@@ -20,31 +44,6 @@
 - **相册与草稿箱**：照片按月自动归档；日记写到一半会自动存进草稿，不怕丢失
 - **贴心陪伴**：应用里的狗狗「锦」会陪着你，还有本地合成的白噪音、夜间模式陪你安静写字
 - **自定义头像**：从相册选一张喜欢的图，自动裁成方形，只保存在本机
-
-## 🎬 操作演示
-
-[![锦记操作演示](demo/cover.png)](demo/jinji-demo.mp4)
-
-- [观看完整操作视频（49 秒 · MP4 · 4.5 MB）](demo/jinji-demo.mp4)
-- 演示内容：左右滑动翻阅日记 → 查看日记详情 → 写一篇日记 → 纪念航线与每年重复 → 每日日签签收 → 数据备份 → 夜间模式
-
-## 📱 界面截图
-
-| 日记本 | 日记详情 | 写日记 |
-| --- | --- | --- |
-| <img src="docs/screenshots/01-日记本.png" width="240"> | <img src="docs/screenshots/02-日记详情.png" width="240"> | <img src="docs/screenshots/03-写日记.png" width="240"> |
-
-| 纪念航线 | 纪念日编辑 | 日签（签收前） |
-| --- | --- | --- |
-| <img src="docs/screenshots/04-纪念航线.png" width="240"> | <img src="docs/screenshots/05-纪念日编辑.png" width="240"> | <img src="docs/screenshots/06-日签-签收前.png" width="240"> |
-
-| 日签 | 我的 | 数据备份 |
-| --- | --- | --- |
-| <img src="docs/screenshots/07-日签.png" width="240"> | <img src="docs/screenshots/08-我的.png" width="240"> | <img src="docs/screenshots/09-数据备份.png" width="240"> |
-
-| 夜间模式 | 纪念航线列表 |
-| --- | --- |
-| <img src="docs/screenshots/10-夜间模式.png" width="240"> | <img src="docs/screenshots/11-纪念航线列表.png" width="240"> |
 
 ## 🔒 关于数据与隐私
 
