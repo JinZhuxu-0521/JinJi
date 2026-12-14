@@ -7,25 +7,13 @@
 ## 📱 界面一览
 
 <p align="center">
-  <img src="assets/demo.gif" width="200" alt="锦记操作演示">
-  <br>
-  <sub>操作演示：日记本 → 写日记 → 纪念航线 → 每日日签 → 统计 → 我的 → 夜间模式</sub>
+  <img src="assets/showcase.jpg" width="760" alt="锦记界面一览：天气打卡、日记本、写日记、纪念航线、每日日签、记录统计、我的、夜间模式">
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/01-home.png" width="118" alt="日记本">
-  <img src="assets/screenshots/02-editor.png" width="118" alt="写日记">
-  <img src="assets/screenshots/03-memories.jpg" width="118" alt="纪念航线">
+  <img src="assets/demo.gif" width="220" alt="锦记操作演示">
   <br>
-  <sub>日记本 · 写日记 · 纪念航线</sub>
-</p>
-
-<p align="center">
-  <img src="assets/screenshots/04-quotes.png" width="118" alt="每日日签">
-  <img src="assets/screenshots/05-stats.png" width="118" alt="记录统计">
-  <img src="assets/screenshots/06-night.png" width="118" alt="夜间模式">
-  <br>
-  <sub>每日日签 · 记录统计 · 夜间模式</sub>
+  <sub>操作演示：天气打卡 → 日记本 → 写日记 → 纪念航线 → 每日日签 → 记录统计 → 我的 → 夜间模式</sub>
 </p>
 
 ## 📥 下载与安装
