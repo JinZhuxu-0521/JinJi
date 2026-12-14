@@ -7,25 +7,20 @@
 ## 📱 界面一览
 
 <p align="center">
-  <img src="assets/screenshots/01-home.png" width="180" alt="日记本">
-  <img src="assets/screenshots/02-editor.png" width="180" alt="写日记">
-  <img src="assets/screenshots/03-memories.png" width="180" alt="纪念航线">
-  <br>
-  <sub>日记本 · 写日记 · 纪念航线</sub>
-</p>
-
-<p align="center">
-  <img src="assets/screenshots/04-quotes.png" width="180" alt="每日日签">
-  <img src="assets/screenshots/05-stats.png" width="180" alt="记录统计">
-  <img src="assets/screenshots/06-night.png" width="180" alt="夜间模式">
-  <br>
-  <sub>每日日签 · 记录统计 · 夜间模式</sub>
-</p>
-
-<p align="center">
-  <img src="assets/demo.gif" width="300" alt="锦记操作演示">
+  <img src="assets/demo.gif" width="230" alt="锦记操作演示">
   <br>
   <sub>操作演示：日记本 → 写日记 → 纪念航线 → 每日日签 → 统计 → 我的 → 夜间模式</sub>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/01-home.png" width="128" alt="日记本">
+  <img src="assets/screenshots/02-editor.png" width="128" alt="写日记">
+  <img src="assets/screenshots/03-memories.png" width="128" alt="纪念航线">
+  <img src="assets/screenshots/04-quotes.png" width="128" alt="每日日签">
+  <img src="assets/screenshots/05-stats.png" width="128" alt="记录统计">
+  <img src="assets/screenshots/06-night.png" width="128" alt="夜间模式">
+  <br>
+  <sub>日记本 · 写日记 · 纪念航线 · 每日日签 · 记录统计 · 夜间模式</sub>
 </p>
 
 ## 📥 下载与安装
