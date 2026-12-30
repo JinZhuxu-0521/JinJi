@@ -7,11 +7,11 @@
 ## 📱 界面一览
 
 <p align="center">
-  <img src="assets/showcase.jpg?v=229b" width="760" alt="锦记界面一览：天气打卡、日记本、写日记、纪念航线、每日日签、记录统计、我的、夜间模式">
+  <img src="assets/showcase.jpg?v=229c" width="760" alt="锦记界面一览：天气打卡、日记本、写日记、纪念航线、每日日签、记录统计、我的、夜间模式">
 </p>
 
 <p align="center">
-  <img src="assets/demo.gif?v=229b" width="220" alt="锦记操作演示">
+  <img src="assets/demo.gif?v=229c" width="220" alt="锦记操作演示">
   <br>
   <sub>操作演示：天气打卡 → 日记本 → 写日记 → 纪念航线 → 每日日签 → 记录统计 → 我的 → 夜间模式</sub>
 </p>
